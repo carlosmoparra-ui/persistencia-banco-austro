@@ -1,0 +1,9 @@
+target/
+*.db
+banco_austro_db.*
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
